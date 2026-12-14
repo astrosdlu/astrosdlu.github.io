@@ -1,6 +1,6 @@
 {
   "source": "https://ui.adsabs.harvard.edu/public-libraries/Ehu1oU_ISIairGeqwhMJWw",
-  "updated": "2026-12-07T17:54:25Z",
+  "updated": "2026-12-14T23:55:27Z",
   "publications": [
     {
       "bibcode": "2026arXiv260916187W",
@@ -183,6 +183,16 @@
       "category": "co-author"
     },
     {
+      "bibcode": "2024MNRAS.527.7028W",
+      "title": "Kinematical coherence between satellite galaxies and host stellar discs for MaNGA and SAMI galaxies",
+      "year": "2024",
+      "authors": "Wang S., Xu D., Lu S., Li C.",
+      "publication": "Monthly Notices of the Royal Astronomical Society, 527, 7028.",
+      "adsUrl": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.7028W/abstract",
+      "doiUrl": "https://doi.org/10.1093/mnras/stad3634",
+      "category": "co-author"
+    },
+    {
       "bibcode": "2024MNRAS.527.1580W",
       "title": "MaNGA DynPop - IV. Stacked total density profile of galaxy groups and clusters from combining dynamical models of integral-field stellar kinematics and galaxy-galaxy lensing",
       "year": "2024",
@@ -190,16 +200,6 @@
       "publication": "Monthly Notices of the Royal Astronomical Society, 527, 1580.",
       "adsUrl": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.1580W/abstract",
       "doiUrl": "https://doi.org/10.1093/mnras/stad3214",
-      "category": "co-author"
-    },
-    {
-      "bibcode": "2024MNRAS.527..706Z",
-      "title": "MaNGA DynPop - III. Stellar dynamics versus stellar population relations in 6000 early-type and spiral galaxies: Fundamental Plane, mass-to-light ratios, total density slopes, and dark matter fractions",
-      "year": "2024",
-      "authors": "Zhu K., Lu S., Cappellari M., Li R., Mao S., et al.",
-      "publication": "Monthly Notices of the Royal Astronomical Society, 527, 706.",
-      "adsUrl": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.527..706Z/abstract",
-      "doiUrl": "https://doi.org/10.1093/mnras/stad3213",
       "category": "co-author"
     }
   ]
